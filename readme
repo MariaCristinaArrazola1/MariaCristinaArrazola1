@@ -1,0 +1,71 @@
+````md
+# 📘 Manual de Instalación y Ejecución  
+## SisCoca UI
+
+Este proyecto está desarrollado con **Vite**, **React** y **TypeScript**.  
+Para la gestión de dependencias se utiliza **pnpm**, un gestor de paquetes más rápido y eficiente que npm.
+
+---
+
+## 🛠️ Requisitos Previos
+
+- Node.js (incluye npm)
+- npm instalado
+
+---
+
+## 📦 Instalación de pnpm
+
+El proyecto está configurado para usar **pnpm**. Instálalo de forma global con:
+
+```bash
+npm install -g pnpm
+````
+
+> **Nota:**
+> En Mac o Linux, si hay error de permisos:
+>
+> ```bash
+> sudo npm install -g pnpm
+> ```
+
+---
+
+## 📂 Ubicarse en el Proyecto
+
+Desde la terminal, navega hasta la carpeta raíz del proyecto (donde está `package.json`):
+
+```bash
+cd ui-plantilla
+```
+
+---
+
+## 📥 Instalación de Dependencias
+
+Instala todas las librerías necesarias (React, Tailwind, Shadcn UI, etc.):
+
+```bash
+pnpm install
+```
+
+---
+
+## ▶️ Ejecución del Servidor de Desarrollo
+
+Inicia el proyecto en modo desarrollo:
+
+```bash
+pnpm dev
+```
+
+La terminal mostrará una URL local, normalmente:
+
+```
+http://localhost:5173/
+```
+
+Abre ese enlace en tu navegador para ver la aplicación.
+
+```
+```
